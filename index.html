@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Sorting Generator</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="header"><h1>Sorting Generator</h1></div>
+
+    <div class="container">
+      <div class="sidebar">
+        <select id="selectAlgo" class="select-algorithm">
+          <option value="bubbleSort" selected>Bubble Sort</option>
+          <option value="insertionSort">Insertion Sort</option>
+          <option value="selectionSort">Selection Sort</option>
+          <option value="quickSort">Quick Sort</option>
+        </select>
+
+        <div class="generate-new">
+          <p>Generate New Array</p>
+          <input
+            type="number"
+            id="numbersBars"
+            max="20"
+            min="1"
+            value="10"
+          />
+          <button id="generatedBtn">New</button>
+        </div>
+
+        <div class="speed-control">
+          <p>Speed: <span id="speedValue">300</span> ms</p>
+          <input
+            type="range"
+            id="speedRange"
+            min="5"
+            max="2000"
+            step="50"
+            value="300"
+          />
+        </div>
+
+        <div class="buttons">
+          <button id="solveBtn">Sort</button>
+        </div>
+      </div>
+
+      <div class="stage" id="stage"></div>
+    </div>
+
+    <div id="sortedBanner" class="banner hidden">
+      The Array is Already Sorted ✅
+    </div>
+
+    <script src="index.js" type="module" defer></script>
+  </body>
+</html>
